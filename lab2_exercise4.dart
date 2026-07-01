@@ -19,5 +19,6 @@ void main() {
   // ลองกำหนดค่าอีกครั้ง (จะไม่มีผลเพราะไม่ใช่ null แล้ว)
   middleName ??= 'Something Else';
   print('Middle name after second assignment: $middleName');
+  print('hello');
 }
 
